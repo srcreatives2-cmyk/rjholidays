@@ -4,7 +4,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
     "id": "winter-in-kashmir",
     "slug": "/blog/winter-in-kashmir.html",
     "title": "“Winter in Kashmir What to Expect, Weather and Where to Go”",
-    "excerpt": "One or two sentences shown on the blog card and in Google results.",
+    "excerpt": "A Complete Travel Guide to Snowfall, Gulmarg, Srinagar & Pahalgam",
     "category": "Destination Guides",
     "tags": [
       "Kashmir",
