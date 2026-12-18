@@ -1,1 +1,43 @@
 
+name: Build and Publish Blog Posts
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'posts/**'
+      - 'tools/**'
+      - 'blog.html'
+      - 'js/blog.js'
+      - 'js/blog-generated.js'
+      - 'tools/blog_template.html'
+      - '.github/workflows/build-blog.yml'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Build blog posts
+        run: python tools/build_blog.py
+
+      - name: Commit generated blog files
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto-build and publish blog posts"
+          file_pattern: 'blog/*.html js/blog-generated.js sitemap.xml'
+
