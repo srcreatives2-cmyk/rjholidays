@@ -1,5 +1,5 @@
 ---
-title: “Winter in Kashmir: What to Expect, Weather and Where to Go”
+title: “Winter in Kashmir What to Expect, Weather and Where to Go”
 date: 2026-12-18
 category: Destination Guides
 tags: Kashmir, Srinagar, Gulmarg, Winter
