@@ -40,7 +40,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
     "authorImg": "",
     "date": "2026-12-18",
     "dateLabel": "December 18, 2026",
-    "readTime": 15,
+    "readTime": 14,
     "featured": false,
     "trending": false,
     "popular": false,
