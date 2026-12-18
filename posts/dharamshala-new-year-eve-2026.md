@@ -4,7 +4,7 @@ date: 2026-12-18
 category: Destination Guides
 tags: himachal, dharamshala, new year, Winter
 image: dharamshala-new-year-eve-2026.webp
-summary: One or two sentences shown on the blog card and in Google results (about 140-160 characters is ideal).
+summary: Best Places to Celebrate, Winter Experiences & Travel Guide
 ---
 
 
