@@ -4,7 +4,7 @@ date: 2026-12-18
 category: Destination Guides
 tags: Kashmir, Srinagar, Gulmarg, Winter
 image: winter-in-kashmir.webp
-summary: One or two sentences shown on the blog card and in Google results.
+summary: A Complete Travel Guide to Snowfall, Gulmarg, Srinagar & Pahalgam
 ---
 
 ## Winter in Kashmir: A Complete Travel Guide to Snowfall, Gulmarg, Srinagar & Pahalgam
