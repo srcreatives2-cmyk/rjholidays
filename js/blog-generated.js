@@ -22,5 +22,28 @@ window.RJ_BLOG_POSTS_EXTRA = [
     "trending": false,
     "popular": false,
     "newest": true
+  },
+  {
+    "id": "dharamshala-new-year-eve-2026",
+    "slug": "/blog/dharamshala-new-year-eve-2026.html",
+    "title": "dharamshala new year eve 2026",
+    "excerpt": "One or two sentences shown on the blog card and in Google results (about 140-160 characters is ideal).",
+    "category": "Destination Guides",
+    "tags": [
+      "himachal",
+      "dharamshala",
+      "new year",
+      "Winter"
+    ],
+    "image": "/images/blog/dharamshala-new-year-eve-2026.webp",
+    "author": "Rahul Labroo",
+    "authorImg": "",
+    "date": "2026-12-18",
+    "dateLabel": "December 18, 2026",
+    "readTime": 15,
+    "featured": false,
+    "trending": false,
+    "popular": false,
+    "newest": true
   }
 ];
