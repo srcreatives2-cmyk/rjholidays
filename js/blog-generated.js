@@ -27,7 +27,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
     "id": "dharamshala-new-year-eve-2026",
     "slug": "/blog/dharamshala-new-year-eve-2026.html",
     "title": "dharamshala new year eve 2026",
-    "excerpt": "One or two sentences shown on the blog card and in Google results (about 140-160 characters is ideal).",
+    "excerpt": "Best Places to Celebrate, Winter Experiences & Travel Guide",
     "category": "Destination Guides",
     "tags": [
       "himachal",
