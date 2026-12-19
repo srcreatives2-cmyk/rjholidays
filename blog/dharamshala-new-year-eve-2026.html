@@ -39,8 +39,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" /></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap" /></noscript>
 
   <!-- Icons -->
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'" />
@@ -48,7 +48,6 @@
 
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/blog.css" />
-  <link rel="stylesheet" href="/css/theme.css" />
 
 
   <style>
@@ -297,8 +296,9 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="/css/rj-shell.css" />
 </head>
-<body data-static-post="dharamshala-new-year-eve-2026">
+<body class="rj-legacy">
   <div id="rjLoader" role="status" aria-live="polite" aria-label="Loading">
     <div class="rjl-emoji" aria-hidden="true">🥳</div>
     <div class="rjl-brand"><b>RJ</b> Holidays</div>
@@ -311,25 +311,15 @@
 
   <!-- ===== NAVBAR ===== -->
   <!-- ===== NAVBAR ===== -->
-  <header class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="/" class="nav-logo">
-        <span class="logo-rj">RJ</span><span class="logo-holidays">Holidays</span>
-      </a>
-      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="/">Home</a>
-        <a href="/destinations.html">Destinations</a>
-        <a href="/packages.html">Packages</a>
-        <a href="/gallery.html">Gallery</a>
-        <a href="/blog.html" style="color:var(--gold-light)">Blog</a>
-        <a href="/taxi-service-dharamshala.html">Taxi Service</a>
-        <a href="/#about">About Us</a>
-        <a href="/contact.html">Contact</a>
+  <header class="rj-header" id="navbar">
+    <div class="rj-header-in">
+      <a href="/" class="rj-brand" aria-label="RJ Holidays home"><span class="rj-mark"><i>RJ</i></span><span class="rj-brand-t"><b>Holidays</b><small>Travel Studio</small></span></a>
+      <nav class="rj-nav" id="navLinks" aria-label="Main"><a href="/">Home</a><a href="/destinations.html">Destinations</a><a href="/packages.html">Packages</a><a href="/gallery.html">Gallery</a><a href="/blog.html" class="active">Blog</a><a href="/taxi-service-dharamshala.html">Taxi Service</a><a href="/#about">About Us</a><a href="/#reviews">Reviews</a><a href="/contact.html">Contact</a>
+        <div class="rj-nav-foot"><a href="tel:+919317618833">+91 93176 18833</a><a href="mailto:rjholidays9@gmail.com">rjholidays9@gmail.com</a></div>
       </nav>
-      <a href="https://wa.me/919317618833?text=Hi%20RJ%20Holidays%2C%20I%20want%20a%20custom%20tour%20quote!" class="btn-nav" target="_blank" rel="noopener noreferrer">Book Now</a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="rj-call" href="tel:+919317618833" aria-label="Call RJ Holidays"><i class="fa-solid fa-phone"></i></a>
+      <a href="https://wa.me/919317618833?text=Hi%20RJ%20Holidays%2C%20I%20want%20a%20custom%20tour%20quote!" class="rj-btn terra rj-cta-d" target="_blank" rel="noopener noreferrer">Book Now</a>
+      <button class="rj-burger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
 
@@ -847,68 +837,42 @@
   </section>
 
   <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="footer-top">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <div class="footer-logo"><span class="logo-rj">RJ</span><span class="logo-holidays">Holidays</span></div>
-            <p>Dharamshala's most trusted travel agency, crafting unforgettable journeys across the Himalayas since 2013.</p>
-            <h4 class="fc-title">Contact Details</h4>
-            <ul class="footer-contact">
-              <li><i class="fa-solid fa-location-dot"></i> Dharamshala Road, Himachal Pradesh 176215</li>
-              <li><i class="fa-solid fa-phone"></i> <a href="tel:+919317618833">+91 93176 18833</a></li>
-              <li><i class="fa-solid fa-envelope"></i> <a href="mailto:rjholidays9@gmail.com">rjholidays9@gmail.com</a></li>
-            </ul>
-            <a class="footer-wa" href="https://wa.me/919317618833?text=Hi%20RJ%20Holidays%2C%20I%20want%20to%20plan%20a%20trip!" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Instant WhatsApp Support</a>
-            <div class="social-links">
-              <a href="https://www.facebook.com/rjholidays" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
-              <a href="https://www.instagram.com/rjholidays9" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
-              <a href="https://wa.me/919317618833" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
-              <a href="https://g.page/r/CWxcRDSsEXpLEBM/review" aria-label="Google Reviews" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google"></i></a>
-            </div>
-          </div>
-          <div class="footer-col">
-            <h4>Quick Links</h4>
-            <ul>
-              <li><a href="/">Home</a></li>
-              <li><a href="/destinations.html">Destinations</a></li>
-              <li><a href="/packages.html">Packages</a></li>
-              <li><a href="/gallery.html">Gallery &amp; Testimonials</a></li>
-              <li><a href="/blog.html">Blog</a></li>
-              <li><a href="/taxi-service-dharamshala.html">Taxi Service</a></li>
-              <li><a href="/#about">About Us</a></li>
-              <li><a href="/#reviews">Reviews</a></li>
-              <li><a href="/contact.html">Contact</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>Popular Destinations</h4>
-            <ul>
-              <li><a href="/kashmir-tour-package.html">Kashmir</a></li>
-              <li><a href="/himachal-tour-package.html">Himachal Pradesh</a></li>
-              <li><a href="/uttarakhand-tour-package.html">Uttarakhand</a></li>
-              <li><a href="/sikkim-tour-package.html">Sikkim</a></li>
-              <li><a href="/ladakh-tour-package.html">Ladakh</a></li>
-              <li><a href="/nepal-tour-package.html">Nepal</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>Policies &amp; Care</h4>
-            <ul>
-              <li><a href="/terms-conditions.html">Terms &amp; Conditions</a></li>
-              <li><a href="/privacy-policy.html">Privacy Policy</a></li>
-              <li><a href="/contact.html">Get Custom Itinerary Quote</a></li>
-            </ul>
+  <footer class="rj-footer">
+    <div class="top"><div class="rj-wrap">
+      <div class="rj-fgrid">
+        <div style="grid-column:1/-1;max-width:430px">
+          <a href="/" class="rj-brand"><span class="rj-mark"><i>RJ</i></span><span class="rj-brand-t"><b>Holidays</b><small>Travel Studio</small></span></a>
+          <p class="brandp">Dharamshala's most trusted travel agency, crafting unforgettable journeys across the Himalayas since 2013.</p>
+          <div class="rj-social">
+            <a href="https://www.instagram.com/rjholidays9" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/rjholidays" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/919317618833" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://g.page/r/CWxcRDSsEXpLEBM/review" aria-label="Google Reviews" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google"></i></a>
           </div>
         </div>
+        <div><h4>Quick Links</h4><ul>
+          <li><a href="/">Home</a></li><li><a href="/destinations.html">Destinations</a></li><li><a href="/packages.html">Packages</a></li>
+          <li><a href="/gallery.html">Gallery &amp; Testimonials</a></li><li><a href="/blog.html">Blog</a></li><li><a href="/taxi-service-dharamshala.html">Taxi Service</a></li>
+          <li><a href="/#about">About Us</a></li><li><a href="/#reviews">Reviews</a></li><li><a href="/contact.html">Contact</a></li></ul></div>
+        <div><h4>Popular Destinations</h4><ul>
+          <li><a href="/kashmir-tour-package.html">Kashmir</a></li><li><a href="/himachal-tour-package.html">Himachal Pradesh</a></li>
+          <li><a href="/uttarakhand-tour-package.html">Uttarakhand</a></li><li><a href="/sikkim-tour-package.html">Sikkim</a></li>
+          <li><a href="/ladakh-tour-package.html">Ladakh</a></li><li><a href="/nepal-tour-package.html">Nepal</a></li></ul></div>
+        <div><h4>Policies &amp; Care</h4><ul>
+          <li><a href="/terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/contact.html">Get Custom Itinerary Quote</a></li></ul>
+          <div class="rj-fc">
+            <span><i class="fa-solid fa-location-dot"></i> Dharamshala Road, Himachal Pradesh 176215</span>
+            <a href="tel:+919317618833"><i class="fa-solid fa-phone"></i> +91 93176 18833</a>
+            <a href="mailto:rjholidays9@gmail.com"><i class="fa-solid fa-envelope"></i> rjholidays9@gmail.com</a>
+          </div></div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2013–<span id="year">2026</span> RJ Holidays. All rights reserved. | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="/terms-conditions.html">Terms &amp; Conditions</a> | Designed with <i class="fa-solid fa-heart" style="color:#ff2079"></i> in Dharamshala</p>
-      </div>
-    </div>
+      <div class="mark" aria-hidden="true"><b>RJ</b> Holidays</div>
+    </div></div>
+    <div class="rj-wrap"><div class="rj-fbot">
+      <span>&copy; 2013&ndash;<span id="year">2026</span> RJ Holidays. All rights reserved.</span>
+      <a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-conditions.html">Terms &amp; Conditions</a>
+    </div></div>
   </footer>
 
   <!-- ===== STICKY BOOK-THIS-TOUR BAR ===== -->
@@ -947,10 +911,6 @@
   <script src="/js/blog-generated.js" defer></script>
   <script src="/js/blog.js" defer></script>
 
-  <!-- Mobile quick-contact bar -->
-  <div class="mobile-cta" id="mobileCta">
-    <a class="mc-wa" href="https://wa.me/919317618833?text=Hi%20RJ%20Holidays%2C%20I%20want%20to%20plan%20a%20trip!" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-    <a class="mc-call" href="tel:+919317618833"><i class="fa-solid fa-phone"></i> Call Now</a>
-  </div>
+  <script src="/js/rj.js" defer></script>
 </body>
 </html>
