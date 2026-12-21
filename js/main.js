@@ -429,14 +429,16 @@ initCarousel('pkgCarousel');
    own backend (the same RJ_API_BASE used for enquiries above), which in
    turn calls the official Google Places API server-side so the API key
    is never exposed in this frontend code.
-   Expected backend response shape (add a route on your Render backend):
-     GET {RJ_API_BASE}/api/google-reviews
+   Backend route: GET {RJ_API_BASE}/api/google-reviews
      -> { "rating": 4.9, "reviewCount": 124, "reviews": [
             { "author_name": "...", "profile_photo_url": "...",
               "rating": 5, "relative_time_description": "2 months ago",
               "text": "..." }, ... ] }
-   Until that endpoint exists, this section shows an honest "not connected
-   yet" message instead of fake reviews.
+   (see routes/googleReviews.js in the rjholidays-backend repo; it needs
+   GOOGLE_PLACES_API_KEY set on Render — without it the route returns 503.)
+   If live reviews cannot be loaded, the section below shows an honest
+   fallback with a link to the real Google reviews page instead of
+   sitting on "Loading..." and instead of fake reviews.
    ============================================= */
 async function loadGoogleReviews() {
   const track = document.getElementById('reviewsCarousel');
@@ -500,9 +502,13 @@ async function loadGoogleReviews() {
     wrap.querySelectorAll('.carousel-nav').forEach(btn => btn.hidden = false);
     initCarousel('reviewsCarousel', { interval: 5000 });
   } catch (err) {
-    console.warn('[RJ Holidays] Google reviews not connected yet:', err.message);
+    console.warn('[RJ Holidays] Google reviews not loaded:', err.message);
     if (statusEl) {
-      statusEl.textContent = 'Google reviews will appear here once connected — view them directly on Google in the meantime.';
+      // Honest fallback: no fake reviews, no stuck "Loading...".
+      // The 4.9 / 120+ aggregate shown above the carousel is the figure
+      // already published on this site; live review cards appear here
+      // only when the backend returns real Google reviews.
+      statusEl.innerHTML = 'Live Google reviews could not be loaded right now — <a href="https://g.page/r/CWxcRDSsEXpLEBM/review" target="_blank" rel="noopener noreferrer">see all our Google reviews on Google</a>.';
     }
   }
 }
