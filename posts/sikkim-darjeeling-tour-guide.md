@@ -3,7 +3,7 @@ title: sikkim darjeeling tour guide
 date: 2026-12-21
 category: Destination Guides
 tags: Sikkim, Darjeeling, Sikkim Tour, Darjeeling Tour, Sikkim Darjeeling Tour Package, 7 Days Sikkim Itinerary, Gangtok Tourism, North East India Tourism, Himalayan Holiday, RJ Holidays
-image: sikkim-darjeeling-tour-guide-7-days.webp
+image: sikkim-darjeeling-tour-guide.webp
 summary: Planning a Sikkim and Darjeeling trip? Explore this practical 7-day itinerary covering Gangtok, Tsomgo Lake, Darjeeling, Tiger Hill and the famous Toy Train, along with the best time to visit, travel routes, permits and useful travel tips.
 ---
 
