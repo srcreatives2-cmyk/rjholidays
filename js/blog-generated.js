@@ -3,7 +3,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
   {
     "id": "sikkim-darjeeling-tour-guide-travel-itinerary",
     "slug": "/blog/sikkim-darjeeling-tour-guide-travel-itinerary.html",
-    "title": "Sikkim Darjeeling Tour Guide",
+    "title": "sikkim darjeeling tour guide",
     "excerpt": "Planning a Sikkim and Darjeeling trip? Explore this practical 7-day itinerary covering Gangtok, Tsomgo Lake, Darjeeling, Tiger Hill and the famous Toy Train, along with the best time to visit, travel routes, permits and useful travel tips.",
     "category": "Destination Guides",
     "tags": [
