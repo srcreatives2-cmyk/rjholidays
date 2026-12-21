@@ -1,6 +1,6 @@
 ---
 title: Sikkim & Darjeeling Tour Guide – 7 Days Travel Itinerary
-budget date: 2026-12-21
+date: 2026-12-21
 category: Destination Guides
 tags: Sikkim, Darjeeling, Sikkim Tour, Darjeeling Tour, Sikkim Darjeeling Tour Package, 7 Days Sikkim Itinerary, Gangtok Tourism, North East India Tourism, Himalayan Holiday, RJ Holidays
 image: sikkim-darjeeling-tour-guide-7-days.webp
