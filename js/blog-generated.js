@@ -3,7 +3,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
   {
     "id": "ladakh-trip-planning-guide",
     "slug": "/blog/ladakh-trip-planning-guide.html",
-    "title": "Ladakh Trip Planning Guide 2027: Budget, Permits & Best Time",
+    "title": "Ladakh Trip Planning Guide, Budget, Permits & Best Time To Visit",
     "excerpt": "Planning a Ladakh trip? Explore the best time to visit, travel routes, permits, budget factors, itineraries and practical tips for a memorable Ladakh holiday.",
     "category": "Destination Guides",
     "tags": [
