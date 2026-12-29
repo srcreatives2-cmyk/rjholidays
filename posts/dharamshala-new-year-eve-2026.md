@@ -1,5 +1,5 @@
 ---
-title: dharamshala new year eve 2026
+title: Dharamshala New Year Eve 2026
 date: 2026-12-18
 category: Destination Guides
 tags: himachal, dharamshala, new year, Winter
