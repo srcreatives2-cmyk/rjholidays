@@ -430,15 +430,18 @@ initCarousel('pkgCarousel');
    turn calls the official Google Places API server-side so the API key
    is never exposed in this frontend code.
    Backend route: GET {RJ_API_BASE}/api/google-reviews
-     -> { "rating": 4.9, "reviewCount": 124, "reviews": [
+     -> { "rating": 4.9, "reviewCount": 53, "reviews": [
             { "author_name": "...", "profile_photo_url": "...",
               "rating": 5, "relative_time_description": "2 months ago",
               "text": "..." }, ... ] }
    (see routes/googleReviews.js in the rjholidays-backend repo; it needs
    GOOGLE_PLACES_API_KEY set on Render — without it the route returns 503.)
-   If live reviews cannot be loaded, the section below shows an honest
-   fallback with a link to the real Google reviews page instead of
-   sitting on "Loading..." and instead of fake reviews.
+   The homepage already shows six genuine Google reviews as static
+   cards in index.html (copied verbatim from the public Google listing
+   on 29 Dec 2026, 4.9 stars from 53 reviews). A successful fetch here
+   replaces those static cards with the latest live reviews; a failed
+   fetch must leave the static cards untouched — never wipe them and
+   never show a "could not be loaded" message over them.
    ============================================= */
 async function loadGoogleReviews() {
   const track = document.getElementById('reviewsCarousel');
@@ -490,25 +493,24 @@ async function loadGoogleReviews() {
       track.appendChild(card);
     });
 
-    if (typeof data.rating === 'number') {
-      const scoreEl = document.querySelector('.agg-score');
-      if (scoreEl) scoreEl.textContent = `${data.rating.toFixed(1)} / 5`;
-    }
-    if (typeof data.reviewCount === 'number') {
-      const countEl = document.querySelector('.agg-count');
-      if (countEl) countEl.textContent = `Based on ${data.reviewCount}+ Google Reviews`;
-    }
+    // The aggregate shown above the carousel (4.9 stars from 53 Google
+    // reviews) is the verified published figure — leave it as it is.
 
     wrap.querySelectorAll('.carousel-nav').forEach(btn => btn.hidden = false);
     initCarousel('reviewsCarousel', { interval: 5000 });
   } catch (err) {
     console.warn('[RJ Holidays] Google reviews not loaded:', err.message);
-    if (statusEl) {
-      // Honest fallback: no fake reviews, no stuck "Loading...".
-      // The 4.9 / 120+ aggregate shown above the carousel is the figure
-      // already published on this site; live review cards appear here
-      // only when the backend returns real Google reviews.
-      statusEl.innerHTML = 'Live Google reviews could not be loaded right now — <a href="https://g.page/r/CWxcRDSsEXpLEBM/review" target="_blank" rel="noopener noreferrer">see all our Google reviews on Google</a>.';
+    // The static genuine Google review cards in index.html (4.9 stars
+    // from 53 Google reviews, verified 29 Dec 2026) stay in place.
+    // Only show the fallback link if there are no review cards at all.
+    if (track.querySelectorAll('.review-card').length === 0) {
+      if (statusEl) {
+        statusEl.innerHTML = 'Live Google reviews could not be loaded right now — <a href="https://g.page/r/CWxcRDSsEXpLEBM/review" target="_blank" rel="noopener noreferrer">see all our Google reviews on Google</a>.';
+      }
+    } else {
+      // Make the static genuine cards slide like the live ones.
+      wrap.querySelectorAll('.carousel-nav').forEach(btn => btn.hidden = false);
+      initCarousel('reviewsCarousel', { interval: 5000 });
     }
   }
 }
