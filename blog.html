@@ -217,7 +217,89 @@
           <div class="blog-subhead">
             <h2>Latest Articles</h2>
           </div>
-          <div class="blog-grid" id="blogGrid" aria-live="polite"></div>
+          <div class="blog-grid" id="blogGrid" aria-live="polite">
+            <!-- Static cards for crawlers / no-JS readers (same 4 posts as js/blog-generated.js, same markup as rjBlogCardTemplate). js/blog.js re-renders this grid on load, so search, filters and Load More keep working. Keep in sync with posts/*.md via tools/build_blog.py. -->
+            <article class="blog-card">
+              <div class="blog-card-img">
+                <a href="/blog/sikkim-darjeeling-tour-guide.html" aria-label="Read Sikkim &amp; Darjeeling Tour Guide – 7 Days Travel Itinerary">
+                  <img src="/images/blog/gangtok-pelling.webp" alt="Sikkim &amp; Darjeeling Tour Guide – 7 Days Travel Itinerary" loading="lazy" width="400" height="250" />
+                </a>
+                <span class="blog-card-cat">Itineraries</span>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-meta">
+                  <span><i class="fa-regular fa-clock"></i> 8 min read</span>
+                  <span><i class="fa-regular fa-calendar"></i> December 22, 2026</span>
+                </div>
+                <h3><a href="/blog/sikkim-darjeeling-tour-guide.html">Sikkim &amp; Darjeeling Tour Guide – 7 Days Travel Itinerary</a></h3>
+                <p>A complete 7-day Sikkim and Darjeeling itinerary — Gangtok, Tsomgo Lake, Nathula, Pelling and Darjeeling — with day-by-day plans, permits, best time to visit and practical tips.</p>
+                <div class="blog-card-footer">
+                  <span class="blog-author-mini"><span class="author-avatar author-avatar-sm" aria-hidden="true">RL</span> Rahul Labroo</span>
+                  <a href="/blog/sikkim-darjeeling-tour-guide.html" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+            <article class="blog-card">
+              <div class="blog-card-img">
+                <a href="/blog/ladakh-trip-planning-guide.html" aria-label="Read Ladakh Trip Planning Guide, Budget, Permits &amp; Best Time To Visit">
+                  <img src="/images/blog/ladakh-trip-planning-guide.webp" alt="Ladakh Trip Planning Guide, Budget, Permits &amp; Best Time To Visit" loading="lazy" width="400" height="250" />
+                </a>
+                <span class="blog-card-cat">Destination Guides</span>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-meta">
+                  <span><i class="fa-regular fa-clock"></i> 15 min read</span>
+                  <span><i class="fa-regular fa-calendar"></i> December 21, 2026</span>
+                </div>
+                <h3><a href="/blog/ladakh-trip-planning-guide.html">Ladakh Trip Planning Guide, Budget, Permits &amp; Best Time To Visit</a></h3>
+                <p>Planning a Ladakh trip? Explore the best time to visit, travel routes, permits, budget factors, itineraries and practical tips for a memorable Ladakh holiday.</p>
+                <div class="blog-card-footer">
+                  <span class="blog-author-mini"><span class="author-avatar author-avatar-sm" aria-hidden="true">RL</span> Rahul Labroo</span>
+                  <a href="/blog/ladakh-trip-planning-guide.html" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+            <article class="blog-card">
+              <div class="blog-card-img">
+                <a href="/blog/winter-in-kashmir.html" aria-label="Read Winter in Kashmir: What to Expect, Weather and Where to Go">
+                  <img src="/images/blog/winter-in-kashmir.webp" alt="Winter in Kashmir: What to Expect, Weather and Where to Go" loading="lazy" width="400" height="250" />
+                </a>
+                <span class="blog-card-cat">Destination Guides</span>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-meta">
+                  <span><i class="fa-regular fa-clock"></i> 11 min read</span>
+                  <span><i class="fa-regular fa-calendar"></i> December 18, 2026</span>
+                </div>
+                <h3><a href="/blog/winter-in-kashmir.html">Winter in Kashmir: What to Expect, Weather and Where to Go</a></h3>
+                <p>A Complete Travel Guide to Snowfall, Gulmarg, Srinagar &amp; Pahalgam</p>
+                <div class="blog-card-footer">
+                  <span class="blog-author-mini"><span class="author-avatar author-avatar-sm" aria-hidden="true">RL</span> Rahul Labroo</span>
+                  <a href="/blog/winter-in-kashmir.html" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+            <article class="blog-card">
+              <div class="blog-card-img">
+                <a href="/blog/dharamshala-new-year-eve-2026.html" aria-label="Read Dharamshala New Year Eve 2026">
+                  <img src="/images/blog/dharamshala-new-year-eve-2026.webp" alt="Dharamshala New Year Eve 2026" loading="lazy" width="400" height="250" />
+                </a>
+                <span class="blog-card-cat">Destination Guides</span>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-meta">
+                  <span><i class="fa-regular fa-clock"></i> 14 min read</span>
+                  <span><i class="fa-regular fa-calendar"></i> December 18, 2026</span>
+                </div>
+                <h3><a href="/blog/dharamshala-new-year-eve-2026.html">Dharamshala New Year Eve 2026</a></h3>
+                <p>Best Places to Celebrate, Winter Experiences &amp; Travel Guide</p>
+                <div class="blog-card-footer">
+                  <span class="blog-author-mini"><span class="author-avatar author-avatar-sm" aria-hidden="true">RL</span> Rahul Labroo</span>
+                  <a href="/blog/dharamshala-new-year-eve-2026.html" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
           <p class="no-results" id="noResults"><i class="fa-solid fa-map-location-dot"></i><br />No articles found. Try a different search or category.</p>
           <div class="load-more-wrap">
             <button class="btn-load-more" id="loadMoreBtn">Load More Articles <i class="fa-solid fa-chevron-down"></i></button>
