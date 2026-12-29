@@ -60,7 +60,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
   {
     "id": "winter-in-kashmir",
     "slug": "/blog/winter-in-kashmir.html",
-    "title": "“Winter in Kashmir What to Expect, Weather and Where to Go”",
+    "title": "Winter in Kashmir: What to Expect, Weather and Where to Go",
     "excerpt": "A Complete Travel Guide to Snowfall, Gulmarg, Srinagar & Pahalgam",
     "category": "Destination Guides",
     "tags": [
@@ -83,7 +83,7 @@ window.RJ_BLOG_POSTS_EXTRA = [
   {
     "id": "dharamshala-new-year-eve-2026",
     "slug": "/blog/dharamshala-new-year-eve-2026.html",
-    "title": "dharamshala new year eve 2026",
+    "title": "Dharamshala New Year Eve 2026",
     "excerpt": "Best Places to Celebrate, Winter Experiences & Travel Guide",
     "category": "Destination Guides",
     "tags": [
