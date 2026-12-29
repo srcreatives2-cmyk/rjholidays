@@ -1,0 +1,68 @@
+/* RJ Holidays — Live Weather (Open-Meteo, no key). Matches the v6 shell tokens. */
+.rj-wx-btn{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(16,30,42,.16);background:rgba(255,255,255,.65);color:#8c0031;cursor:pointer;padding:0;transition:background .25s,transform .25s}
+.rj-wx-btn:hover{background:#fff;transform:translateY(-1px)}
+.rj-wx-btn svg{width:21px;height:21px;display:block}
+.rj-wx-btn .rj-wx-temp{position:absolute;right:-2px;bottom:-4px;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:#b86633;color:#fff;font:700 10px/18px 'Jost',system-ui,sans-serif;text-align:center}
+.rj-wx-btn{position:relative}
+
+/* ---------- modal ---------- */
+.rjwx{position:fixed;inset:0;z-index:4600;background:rgba(10,16,22,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:none;align-items:flex-start;justify-content:center;padding:14px;overflow-y:auto}
+.rjwx.open{display:flex}
+.rjwx-card{position:relative;width:100%;max-width:560px;margin:auto;background:#f8f4ed;border-radius:28px;padding:26px 22px 20px;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:rjwxIn .28s ease}
+@keyframes rjwxIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+.rjwx-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#101e2a;color:#fff;font-size:22px;line-height:1;cursor:pointer;flex:none}
+.rjwx-tag{display:block;margin:0 48px 6px 0;font:700 11px/1.4 'Jost',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#b86633}
+.rjwx-title{font:400 clamp(28px,7vw,34px)/1.1 'Cormorant Garamond',Georgia,serif;color:#101e2a}
+.rjwx-sub{color:#6b747c;font-size:14px;margin-top:4px}
+.rjwx-search{width:100%;border:1px solid #e1d9c9;background:#fff;border-radius:14px;padding:13px 15px;font:500 16px 'Jost',system-ui,sans-serif;outline:none;margin-top:16px;color:#101e2a}
+.rjwx-search:focus{border-color:#b86633}
+.rjwx-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.rjwx-chips::-webkit-scrollbar{display:none}
+.rjwx-chip{flex:none;border:1px solid #ddd5c6;background:#fff;color:#101e2a;border-radius:999px;padding:8px 14px;font:500 13px 'Jost',system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.rjwx-chip.on{background:#101e2a;border-color:#101e2a;color:#fff}
+.rjwx-places{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;max-height:132px;overflow-y:auto}
+.rjwx-place{border:1px solid #e4ddcf;background:#fff;border-radius:999px;padding:8px 13px;font:500 14px 'Jost',system-ui,sans-serif;color:#101e2a;cursor:pointer}
+.rjwx-place.on{background:#b86633;border-color:#b86633;color:#fff}
+.rjwx-none{color:#6b747c;font-size:14px;padding:10px 2px}
+.rjwx-body{margin-top:14px}
+.rjwx-now{display:flex;align-items:center;gap:16px;background:#101e2a;color:#fff;border-radius:20px;padding:18px}
+.rjwx-now .ic{font-size:44px;line-height:1;flex:none}
+.rjwx-now .t{font:400 46px/1 'Cormorant Garamond',Georgia,serif}
+.rjwx-now .c{font-size:15px;color:rgba(255,255,255,.85);margin-top:2px}
+.rjwx-now .fl{font-size:13px;color:rgba(255,255,255,.6);margin-top:4px}
+.rjwx-now .mm{margin-left:auto;text-align:right;font-size:14px;line-height:1.7;color:rgba(255,255,255,.85);white-space:nowrap}
+.rjwx-now .mm b{color:#e8c89c;font-weight:600}
+.rjwx-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.rjwx-stat{background:#fff;border:1px solid #e9e1d2;border-radius:14px;padding:11px 13px;font-size:14px;color:#101e2a}
+.rjwx-stat small{display:block;font:700 10px/1.3 'Jost',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6b747c;margin-bottom:3px}
+.rjwx-sun{display:flex;gap:8px;margin-top:10px}
+.rjwx-sun div{flex:1;background:#fff;border:1px solid #e9e1d2;border-radius:14px;padding:11px 13px;font-size:14px;text-align:center}
+.rjwx-sun small{display:block;font:700 10px/1.3 'Jost',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6b747c;margin-bottom:3px}
+.rjwx-alert{margin-top:10px;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.5;background:#fdf3e3;border:1px solid #e8c89c;color:#6b3a12}
+.rjwx-alert b{color:#8c0031}
+.rjwx-days{margin-top:14px}
+.rjwx-days h3{font:400 22px 'Cormorant Garamond',Georgia,serif;color:#101e2a;margin-bottom:8px}
+.rjwx-day{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e9e1d2;border-radius:12px;padding:9px 13px;font-size:14px;margin-bottom:6px}
+.rjwx-day .d{width:64px;flex:none;font-weight:600}
+.rjwx-day .ic{font-size:20px;width:28px;text-align:center;flex:none}
+.rjwx-day .pc{margin-left:auto;color:#6b747c;font-size:13px;white-space:nowrap}
+.rjwx-day .mm2{font-weight:600;white-space:nowrap}
+.rjwx-day .mm2 span{color:#6b747c;font-weight:400}
+.rjwx-meta{margin-top:12px;font-size:12.5px;color:#6b747c;text-align:center}
+.rjwx-disc{margin-top:8px;font-size:12.5px;line-height:1.55;color:#6b747c;background:rgba(16,30,42,.04);border-radius:12px;padding:10px 12px}
+.rjwx-err{margin-top:14px;background:#fdf0ec;border:1px solid #eec9bd;border-radius:16px;padding:18px;text-align:center;color:#6b2a1e;font-size:15px;line-height:1.6}
+.rjwx-err button{margin-top:12px;border:0;border-radius:999px;background:#b86633;color:#fff;padding:12px 22px;font:500 13px 'Jost',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.rjwx-loading{margin-top:14px;text-align:center;color:#6b747c;font-size:15px;padding:22px 0}
+.rjwx-loading i{display:block;width:34px;height:2px;background:#d3b177;margin:0 auto 12px;animation:rjwxBar 1.1s ease-in-out infinite}
+@keyframes rjwxBar{0%{transform:translateX(-16px)}100%{transform:translateX(16px)}}
+@media (max-width:480px){
+  .rjwx{padding:10px}
+  .rjwx-card{padding:22px 16px 16px;border-radius:22px}
+  .rjwx-now .t{font-size:40px}
+  .rjwx-now .ic{font-size:38px}
+  .rjwx-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .rjwx-card{animation:none}
+  .rjwx-loading i{animation:none}
+}

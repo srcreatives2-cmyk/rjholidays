@@ -247,3 +247,18 @@
   } else rv.forEach(function (el) { el.classList.add('in'); });
 
 })();
+
+/* RJ Holidays weather — load the live-weather feature (css + js) on every page.
+   Absolute paths so it works from the site root and from /blog/ posts too. */
+(function () {
+  'use strict';
+  if (window.__rjWxBoot) return; window.__rjWxBoot = true;
+  if (!document.querySelector('link[href="/css/weather.css"]')) {
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/css/weather.css';
+    document.head.appendChild(l);
+  }
+  if (!document.querySelector('script[src="/js/weather.js"]')) {
+    var s = document.createElement('script'); s.src = '/js/weather.js'; s.defer = true;
+    document.head.appendChild(s);
+  }
+})();
